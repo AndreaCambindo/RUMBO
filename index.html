@@ -1,7 +1,39 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rumbo</title>
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
-<meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbz8HAMelN7mGSXVHVV4Q9dY0EpYDxMw1SPwQDRKJSpoqzQKXTMFeJL6I7HUtJR6qtnh/exec">
-<title>Rumbo</title></head>
-<body><a href="https://script.google.com/macros/s/AKfycbz8HAMelN7mGSXVHVV4Q9dY0EpYDxMw1SPwQDRKJSpoqzQKXTMFeJL6I7HUtJR6qtnh/exec">Abrir Rumbo</a></body></html>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#a80f3a">
+<meta name="apple-mobile-web-app-title" content="Rumbo">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<script>
+  var APP = 'https://script.google.com/macros/s/AKfycbz8HAMelN7mGSXVHVV4Q9dY0EpYDxMw1SPwQDRKJSpoqzQKXTMFeJL6I7HUtJR6qtnh/exec';
+  // Abierta desde el ícono de la pantalla de inicio: entra directo a la app
+  if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone) location.replace(APP);
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#a80f3a;color:#fff;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+  img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+  h1{font-size:34px;margin:18px 0 4px}
+  p{margin:0 auto;max-width:380px;opacity:.9}
+  a.go{display:inline-block;margin:24px 0 28px;background:#fff;color:#a80f3a;font-weight:700;font-size:18px;text-decoration:none;padding:14px 32px;border-radius:12px}
+  details{max-width:380px;margin:0 auto;background:rgba(0,0,0,.18);border-radius:12px;padding:12px 16px;text-align:left}
+  summary{cursor:pointer;font-weight:600}
+  details p{margin:8px 0 0;max-width:none}
+</style></head>
+<body><main>
+  <img src="apple-touch-icon.png" alt="">
+  <h1>Rumbo</h1>
+  <p>El organizador de nuestro viaje: itinerario, reservas, presupuesto y tiquetes.</p>
+  <a class="go" id="go" href="#">Abrir Rumbo</a>
+  <details><summary>Ponerla en la pantalla de inicio del celular</summary>
+    <p><b>Android (Chrome):</b> menú ⋮ → <i>Agregar a la pantalla principal</i> o <i>Instalar app</i>.</p>
+    <p><b>iPhone (Safari):</b> botón Compartir □↑ → <i>Agregar a inicio</i>.</p>
+    <p>Hazlo desde esta página, no desde la app, para que salga el ícono de Rumbo.</p>
+  </details>
+</main>
+<script>document.getElementById('go').href = APP;</script>
+</body></html>
